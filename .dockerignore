@@ -1,0 +1,8 @@
+.git
+target
+adidas-recomendador
+.env
+.env.*
+*.log
+*.zip
+.settings
