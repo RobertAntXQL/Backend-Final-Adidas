@@ -29,7 +29,8 @@ DB_CONFIG = {
     "charset": "utf8mb4",
     "cursorclass": pymysql.cursors.DictCursor,
 }
-
+if os.getenv("ADIDAS_DB_SSL", "false").lower() == "true":
+    DB_CONFIG["ssl"] = {"check_hostname": False}
 
 def obtener_productos() -> pd.DataFrame:
     query = """
